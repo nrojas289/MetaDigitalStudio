@@ -1,0 +1,4 @@
+.agent/
+.gemini/
+*.log
+.DS_Store

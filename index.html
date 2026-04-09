@@ -18,7 +18,9 @@
     <meta property="twitter:title" content="Meta Digital Studio | Villavicencio">
     <meta property="twitter:description" content="Domina Google Maps y vende más por internet en el Meta.">
 
+    <link rel="canonical" href="https://metadigitalstudio.com/">
     <title>Meta Digital Studio | Páginas Web & Google Maps Villavicencio</title>
+
 
     <!-- Schema.org JSON-LD (SEO Local) -->
     <script type="application/ld+json">
@@ -74,7 +76,7 @@
 
     <header id="main-header">
         <a href="#" class="logo">
-            <i class="fa-solid fa-rocket" style="color: var(--gold-primary);"></i> MDS
+            <img src="logo-mds-seamless.png" alt="Meta Digital Studio - Agencia de Marketing Digital y SEO en Villavicencio" style="height: 60px;">
         </a>
         <nav class="nav-links">
             <a href="#">Inicio</a>
@@ -83,8 +85,11 @@
             <a href="#nosotros">Nosotros</a>
             <a href="#contacto">Contacto</a>
         </nav>
-        <div class="header-cta">
+        <div class="header-cta" style="display: flex; gap: 15px; align-items: center;">
             <a href="https://wa.me/573012198285" class="btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">WhatsApp Live</a>
+            <button id="menu-toggle" class="menu-btn" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars"></i>
+            </button>
         </div>
     </header>
 
@@ -141,41 +146,53 @@
 
     <section id="servicios" class="services-section">
         <div class="section-header">
-            <h2 class="gradient-text-gold">Soluciones Digitales de Alto Nivel</h2>
-            <p style="color: var(--text-muted); font-size: 1.2rem;">Diseñamos el futuro de tu empresa con tecnología de vanguardia y resultados en 48 horas.</p>
+            <h2 class="gradient-text-gold">Diseño Web & Marketing Digital en Villavicencio</h2>
+            <p style="color: var(--text-muted); font-size: 1.2rem;">Soluciones de alto impacto diseñadas para dominar el mercado local con tecnología de vanguardia y resultados en 48 horas.</p>
         </div>
 
         <div class="services-grid">
+            <!-- Posicionamiento Google Maps -->
+            <div class="service-card glass-panel">
+                <span class="service-tag">TOP #1 MAPS</span>
+                <i class="fa-solid fa-location-dot service-icon"></i>
+                <h3>Posicionamiento Google Maps Villavicencio</h3>
+                <p>Optimizamos tu perfil de Google Business para que aparezcas en los primeros resultados. Recibe más llamadas y visitas locales de clientes listos para comprar.</p>
+            </div>
+
             <!-- Tiendas Online -->
             <div class="service-card glass-panel">
                 <span class="service-tag">48H DELIVERY</span>
                 <i class="fa-solid fa-cart-shopping service-icon"></i>
-                <h3>Tiendas Online</h3>
-                <p>Vende tus productos a todo el Meta y Colombia las 24 horas del día. Pasarelas de pago integradas y gestión de pedidos vía WhatsApp.</p>
+                <h3>Tiendas Online & E-commerce</h3>
+                <p>Vende tus productos a todo el Meta y Colombia con pasarelas de pago integradas y una experiencia de usuario optimizada para móviles.</p>
             </div>
 
             <!-- Sitios Corporativos -->
             <div class="service-card glass-panel">
                 <span class="service-tag">PREMIUM</span>
                 <i class="fa-solid fa-building service-icon"></i>
-                <h3>Sitios Corporativos</h3>
-                <p>Eleva el perfil de tu empresa con una identidad digital robusta, segura y optimizada para convertir visitantes en clientes reales.</p>
+                <h3>Páginas Web Villavicencio</h3>
+                <p>Diseño web profesional y responsivo que eleva el perfil de tu empresa y convierte visitantes en clientes reales.</p>
             </div>
+        </div>
+    </section>
 
-            <!-- Blog Estratégico -->
-            <div class="service-card glass-panel blog-card">
-                <span class="service-tag">LATEST POST</span>
-                <div class="blog-img">
-                    <i class="fa-solid fa-map-location-dot"></i>
+    <!-- Blog Section -->
+    <section id="blog" class="services-section" style="padding-top: 0;">
+        <div class="services-grid" style="grid-template-columns: 1fr;">
+            <div class="service-card glass-panel blog-card" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; align-items: center; padding: 4rem;">
+                <div class="blog-img" style="height: 300px; margin-bottom: 0;">
+                    <i class="fa-solid fa-map-location-dot" style="font-size: 8rem;"></i>
+                    <div style="position: absolute; bottom: 20px; right: 20px; background: var(--blue-neon); color: black; padding: 5px 15px; border-radius: 5px; font-weight: 700; font-size: 0.8rem;">GUÍA GRATUITA</div>
                 </div>
                 <div>
-                   <span class="blog-date">19 MARZO, 2026</span>
-                   <h3 style="margin-bottom: 1rem;">Cómo Dominar las Ventas en Villavicencio con Google Maps</h3>
-                   <p>El 80% de los villavicenses busca negocios locales antes de comprar. Descubre cómo posicionar tu negocio en el primer lugar.</p>
+                   <span class="blog-date">LATEST INSIGHT | 19 MARZO, 2026</span>
+                   <h2 style="margin-bottom: 1.5rem; font-size: 2.2rem;" class="gradient-text-gold">SEO Local Villavicencio: Cómo dominar Google Maps en 2026</h2>
+                   <p style="font-size: 1.1rem; margin-bottom: 2rem;">¿Sabías que el 80% de los villavicenses busca negocios locales antes de comprar? Descubre las 3 claves técnicas para posicionar tu negocio en el primer lugar.</p>
+                   <button onclick="openPost()" class="btn-primary" style="padding: 1rem 2rem;">
+                        Leer Post Completo <i class="fa-solid fa-arrow-right"></i>
+                   </button>
                 </div>
-                <button onclick="openPost()" class="read-more" style="background: none; border: none; cursor: pointer; text-decoration: none; color: var(--blue-neon); font-weight: 700; margin-top: 1.5rem; display: inline-block;">
-                    Leer Post Completo <i class="fa-solid fa-arrow-right"></i>
-                </button>
             </div>
         </div>
     </section>
@@ -189,18 +206,21 @@
 
         <div class="portfolio-grid">
             <div class="portfolio-item glass-panel">
+                <img src="ecommerce_meta_preview_1774040494752.png" alt="Diseño de Tienda Online E-commerce en Villavicencio - Caso de Éxito Meta Digital Studio" class="portfolio-img">
                 <div class="portfolio-overlay">
                     <h3>E-commerce Global Meta</h3>
                     <p style="color: var(--gold-primary);">Tienda Online 48H</p>
                 </div>
             </div>
             <div class="portfolio-item glass-panel">
+                <img src="real_estate_villavicencio_preview_1774040510256.png" alt="Desarrollo Web para Inmobiliarias en el Meta - Portafolio Meta Digital Studio" class="portfolio-img">
                 <div class="portfolio-overlay">
                     <h3>Corporativo Villavicencio</h3>
                     <p style="color: var(--blue-neon);">Web Inmobiliaria</p>
                 </div>
             </div>
             <div class="portfolio-item glass-panel">
+                <img src="google_maps_dominance_preview_1774040525805.png" alt="Posicionamiento en Google Maps para Negocios Locales - Estrategia SEO Villavicencio" class="portfolio-img">
                 <div class="portfolio-overlay">
                     <h3>Dominio Google Maps</h3>
                     <p style="color: #25d366;">Posicionamiento Local</p>
@@ -211,29 +231,33 @@
 
     <!-- Nosostros Section -->
     <section id="nosotros" class="services-section">
-        <div class="glass-panel" style="padding: 6rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem; align-items: center;">
+        <div class="glass-panel" style="padding: 6rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 4rem; align-items: start;">
             <div style="width: 100%; height: 400px; border-radius: 20px; overflow: hidden; background: linear-gradient(45deg, #1a1a1a, #333); display: flex; align-items: center; justify-content: center;">
-                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.6;">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop" alt="Equipo de Consultoría Digital en Villavicencio - Meta Digital Studio" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.6;">
             </div>
             <div>
                 <h2 class="gradient-text-gold" style="font-size: 3rem; margin-bottom: 2rem;">¿Quiénes Somos?</h2>
                 <p style="color: var(--text-muted); font-size: 1.2rem; margin-bottom: 1.5rem;">
                     En **Meta Digital Studio**, somos un equipo de expertos obsesionados con la intersección entre la tecnología de punta y el crecimiento de negocios locales. 
                 </p>
-                <p style="color: var(--text-muted); font-size: 1.2rem;">
+                <p style="color: var(--text-muted); font-size: 1.2rem; margin-bottom: 3rem;">
                     Nacimos para romper el estándar de "esperas eternas". Creemos que un negocio en **Villavicencio** no puede esperar meses por una web; debe estar vendiendo en **48 horas**.
                 </p>
-            </div>
-            <div style="display: grid; gap: 2rem;">
-                <div class="glass-panel" style="padding: 2rem; border-color: rgba(0, 242, 255, 0.2);">
-                    <h4 style="color: var(--blue-neon);">Visión Global</h4>
-                    <p>Tecnología utilizada por las mejores agencias del mundo, aplicada al mercado del Meta.</p>
+                
+                <!-- Tarjetas Horizontales -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem;">
+                    <div class="glass-panel" style="padding: 2rem; border-color: rgba(0, 242, 255, 0.2);">
+                        <h4 style="color: var(--blue-neon); margin-bottom: 0.5rem;">Visión Global</h4>
+                        <p style="font-size: 0.95rem;">Tecnología utilizada por las mejores agencias del mundo aplicada al mercado del Meta.</p>
+                    </div>
+                    <div class="glass-panel" style="padding: 2rem; border-color: rgba(247, 147, 30, 0.4);">
+
+                        <h4 style="color: var(--gold-primary); margin-bottom: 0.5rem;">Soporte Real</h4>
+                        <p style="font-size: 0.95rem;">Atención personalizada y local. Estamos aquí, en tu ciudad.</p>
+                    </div>
                 </div>
-                <div class="glass-panel" style="padding: 2rem; border-color: rgba(212, 175, 55, 0.2);">
-                    <h4 style="color: var(--gold-primary);">Soporte Real</h4>
-                    <p>Atención personalizada y local. Estamos aquí, en tu ciudad.</p>
-                </div>
             </div>
+
         </div>
     </section>
 
@@ -244,14 +268,14 @@
             <p style="color: var(--text-muted);">Completa el formulario y recibe una propuesta estratégica en tiempo récord.</p>
         </div>
 
-        <form class="contact-form glass-panel">
+        <form id="contact-form" action="contact.php" method="POST" class="contact-form glass-panel">
             <div class="form-group">
                 <label>Nombre Completo</label>
-                <input type="text" placeholder="Tu nombre o empresa">
+                <input type="text" name="nombre" placeholder="Tu nombre o empresa" required>
             </div>
             <div class="form-group">
                 <label>Servicio de Interés</label>
-                <select>
+                <select name="servicio">
                     <option>Dominio Google Maps (Top #1)</option>
                     <option>Tienda Online / E-commerce</option>
                     <option>Sitio Web Corporativo</option>
@@ -260,7 +284,7 @@
             </div>
             <div class="form-group">
                 <label>Tu Mensaje</label>
-                <textarea rows="4" placeholder="Cuéntanos sobre tu negocio en Villavicencio..."></textarea>
+                <textarea name="mensaje" rows="4" placeholder="Cuéntanos sobre tu negocio en Villavicencio..." required></textarea>
             </div>
             <button class="btn-primary" style="justify-content: center; width: 100%; border-radius: 10px;">Enviar Propuesta Estratégica</button>
         </form>
@@ -333,6 +357,28 @@
             }, 400);
             document.body.style.overflow = 'auto';
         }
+
+        // Mobile Menu Logic
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            const icon = menuToggle.querySelector('i');
+            if (navLinks.classList.contains('active')) {
+                icon.classList.replace('fa-bars', 'fa-xmark');
+            } else {
+                icon.classList.replace('fa-xmark', 'fa-bars');
+            }
+        });
+
+        // Close menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                menuToggle.querySelector('i').classList.replace('fa-xmark', 'fa-bars');
+            });
+        });
     </script>
 
 </body>
