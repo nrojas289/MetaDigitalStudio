@@ -1,4 +1,7 @@
 .agent/
 .gemini/
+PROJECT_STATUS.md
+*.md
+!README.md
 *.log
 .DS_Store
